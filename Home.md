@@ -11,11 +11,11 @@ This work supports the Slumping Experiment 2025, "Full Cycle"
 # Sample Identification
 |ID|Dwell Temp (ºC)|Dwell Duration (hrs)|Start|End|Status|
 |---|---|---|---|---|---|
-|SE25-1|760|36|||DONE|
-|SE25-2|760|78|||DONE|
-|SE25-3|760|120||Feb 24, 2025|DONE|
-|SE25-4|745|36|Mon Feb 24, 15:16|Feb 28, 2025|DONE|
-|SE25-5|745|78|Mon Mar 10, 17:25|Mon|In-Progress|
+|SE25-1|760|36|2025-02-01|2025-02-06|DONE|
+|SE25-2|760|78|2025-02-08|2025-02-14|DONE|
+|SE25-3|760|120|2025-02-15|2025-02-23|DONE|
+|SE25-4|745|36|2025-02-24|2025-02-28|DONE|
+|SE25-5|745|78|2025-03-10|2025-03-16|In-Progress|
 |SE25-6|745|120||||
 |SE25-7|730|36||||
 |SE25-8|730|78||||

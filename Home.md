@@ -15,7 +15,7 @@ This work supports the Slumping Experiment 2025, "Full Cycle"
 |SE25-2|760|78|2025-02-08|2025-02-14|Slumped|IATL 174|
 |SE25-3|760|120|2025-02-15|2025-02-23|Slumped|IATL 174|
 |SE25-4|745|36|2025-02-24|2025-02-28|Coated|VAN B08|
-|SE25-5|745|78|2025-03-10|2025-03-16|Slumping In-Progress|VAN B11|
+|SE25-5|745|78|2025-03-10|2025-03-16|Slumped|VAN B11|
 |SE25-6|745|120|||||
 |SE25-7|730|36|||||
 |SE25-8|730|78|||||

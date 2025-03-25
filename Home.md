@@ -11,10 +11,10 @@ This work supports the Slumping Experiment 2025, "Full Cycle"
 # Sample Identification
 |ID|Dwell Temp (ºC)|Dwell Duration (hrs)|Start|End|Status|Location|
 |---|---|---|---|---|---|---|
-|SE25-1|760|36|2025-02-01|2025-02-06|Slumped|IATL 174|
-|SE25-2|760|78|2025-02-08|2025-02-14|Slumped|IATL 174|
-|SE25-3|760|120|2025-02-15|2025-02-23|Slumped|IATL 174|
-|SE25-4|745|36|2025-02-24|2025-02-28|Coated|VAN B08|
+|SE25-1|760|36|2025-02-01|2025-02-06|Coated|VAN B08|
+|SE25-2|760|78|2025-02-08|2025-02-14|Coated|VAN B08|
+|SE25-3|760|120|2025-02-15|2025-02-23|Coated|VAN B08|
+|SE25-4|745|36|2025-02-24|2025-02-28|[Measured](https://iowa-my.sharepoint.com/:f:/g/personal/jhpayne_uiowa_edu/EgqY9xCU9KhJhnOQZYhwSNgBBKn_Gk5K3gVBkmYVVo9Jbw?e=eppdbf), cut|VAN B11|
 |SE25-5|745|78|2025-03-10|2025-03-16|Slumped|VAN B11|
 |SE25-6|745|120|2025-03-18|2025-03-26|Slump In-progress|VAN B11|
 |SE25-7|730|36|||||

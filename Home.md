@@ -11,12 +11,12 @@ This work supports the Slumping Experiment 2025, "Full Cycle"
 # Sample Identification
 |ID|Dwell Temp (ºC)|Dwell Duration (hrs)|Start|End|Status|Location|
 |---|---|---|---|---|---|---|
-|SE25-1|760|36|2025-02-01|2025-02-06|Coated|VAN B08|
-|SE25-2|760|78|2025-02-08|2025-02-14|Coated|VAN B08|
-|SE25-3|760|120|2025-02-15|2025-02-23|Coated|VAN B08|
+|SE25-1|760|36|2025-02-01|2025-02-06|[Measured](https://iowa-my.sharepoint.com/:f:/g/personal/jhpayne_uiowa_edu/ErDpIYSCUoRKonvA19ybengBIgSGF3n2QlAK7a4BpRT9_Q?e=ANBBeP)|VAN B08|
+|SE25-2|760|78|2025-02-08|2025-02-14|[Measured](https://iowa-my.sharepoint.com/:f:/g/personal/jhpayne_uiowa_edu/EklvAaMcC5RBt__kGJw6KVEBUKkKBLc96zWxv5fuwbTfPA?e=3gAJsB)|VAN B08|
+|SE25-3|760|120|2025-02-15|2025-02-23|[Measured](https://iowa-my.sharepoint.com/:f:/g/personal/jhpayne_uiowa_edu/EvvhEcnaZctNpfyolzGsERoBl_tLmBNr6GgpMePE4Q6iAw?e=RgzDfe)|VAN B08|
 |SE25-4|745|36|2025-02-24|2025-02-28|[Measured](https://iowa-my.sharepoint.com/:f:/g/personal/jhpayne_uiowa_edu/EgqY9xCU9KhJhnOQZYhwSNgBBKn_Gk5K3gVBkmYVVo9Jbw?e=eppdbf), cut|VAN B11|
-|SE25-5|745|78|2025-03-10|2025-03-16|Coated|VAN B08|
-|SE25-6|745|120|2025-03-18|2025-03-26|Coated|VAN B08|
+|SE25-5|745|78|2025-03-10|2025-03-16|[Measured](https://iowa-my.sharepoint.com/:f:/g/personal/jhpayne_uiowa_edu/EvE8NKYhE1FKu143PSR1lJwB4XXIcm4DI4kJoUOrv7eVEA?e=QqSH9P), coating removed from edges|VAN B08|
+|SE25-6|745|120|2025-03-18|2025-03-26|[Measured](https://iowa-my.sharepoint.com/:f:/g/personal/jhpayne_uiowa_edu/EuOuBEpUa2NAiOYVSYJnKQgBPvXLo0sRnASvFo3l-AUTnw?e=3cM2RB)|VAN B08|
 |SE25-7|730|36|2025-03-26|2025-03-31|Slumped|B11|
 |SE25-8|775|36|2025-03-31|2025-04-05|Slumped|B11|
 |SE25-9|790|36|2025-04-07|2025-04-12|In-progress||

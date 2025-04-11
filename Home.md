@@ -20,3 +20,5 @@ This work supports the Slumping Experiment 2025, "Full Cycle"
 |SE25-7|730|36|2025-03-26|2025-03-31|Slumped|B11|
 |SE25-8|775|36|2025-03-31|2025-04-05|Slumped|B11|
 |SE25-9|790|36|2025-04-07|2025-04-12|In-progress||
+|SE25-10|730|78|||||
+|SE25-11|730|120|||||

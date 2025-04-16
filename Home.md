@@ -17,8 +17,9 @@ This work supports the Slumping Experiment 2025, "Full Cycle"
 |SE25-4|745|36|2025-02-24|2025-02-28|[Measured](https://iowa-my.sharepoint.com/:f:/g/personal/jhpayne_uiowa_edu/EgqY9xCU9KhJhnOQZYhwSNgBBKn_Gk5K3gVBkmYVVo9Jbw?e=eppdbf), cut|VAN B11|
 |SE25-5|745|78|2025-03-10|2025-03-16|[Measured](https://iowa-my.sharepoint.com/:f:/g/personal/jhpayne_uiowa_edu/EvE8NKYhE1FKu143PSR1lJwB4XXIcm4DI4kJoUOrv7eVEA?e=QqSH9P), coating removed from edges|VAN B08|
 |SE25-6|745|120|2025-03-18|2025-03-26|[Measured](https://iowa-my.sharepoint.com/:f:/g/personal/jhpayne_uiowa_edu/EuOuBEpUa2NAiOYVSYJnKQgBPvXLo0sRnASvFo3l-AUTnw?e=3cM2RB)|VAN B08|
-|SE25-7|730|36|2025-03-26|2025-03-31|Slumped|B11|
-|SE25-8|775|36|2025-03-31|2025-04-05|Slumped|B11|
-|SE25-9|790|36|2025-04-07|2025-04-12|In-progress||
+|SE25-7|730|36|2025-03-26|2025-03-31|Slumped|B08|
+|SE25-8|775|36|2025-03-31|2025-04-05|Slumped|B08|
+|SE25-9|790|36|2025-04-07|2025-04-12|Slump Failed|B08|
+|SPM009|745|78|2025-04-15|2025-04-21|In-progress||
 |SE25-10|730|78|||||
 |SE25-11|730|120|||||

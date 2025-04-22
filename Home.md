@@ -10,7 +10,7 @@ This work supports the Slumping Experiment 2025, "Full Cycle"
 
 # Sample Identification
 |ID|Material|Dwell Temp (ºC)|Dwell Duration (hrs)|Start|End|Status|Location|
-|---|---|---|---|---|---|---|
+|---|---|---|---|---|---|---|---|
 |SE25-1|120x100x1.1 mm glass|760|36|2025-02-01|2025-02-06|[Measured](https://iowa-my.sharepoint.com/:f:/g/personal/jhpayne_uiowa_edu/ErDpIYSCUoRKonvA19ybengBIgSGF3n2QlAK7a4BpRT9_Q?e=ANBBeP)|VAN B08|
 |SE25-2|120x100x1.1 mm glass|760|78|2025-02-08|2025-02-14|[Measured](https://iowa-my.sharepoint.com/:f:/g/personal/jhpayne_uiowa_edu/EklvAaMcC5RBt__kGJw6KVEBUKkKBLc96zWxv5fuwbTfPA?e=3gAJsB)|VAN B08|
 |SE25-3|120x100x1.1 mm glass|760|120|2025-02-15|2025-02-23|[Measured](https://iowa-my.sharepoint.com/:f:/g/personal/jhpayne_uiowa_edu/EvvhEcnaZctNpfyolzGsERoBl_tLmBNr6GgpMePE4Q6iAw?e=RgzDfe)|VAN B08|

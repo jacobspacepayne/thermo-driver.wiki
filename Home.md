@@ -21,5 +21,5 @@ This work supports the Slumping Experiment 2025, "Full Cycle"
 |SE25-8|120x100x1.1 mm glass|775|36|2025-03-31|2025-04-05|SLumped|B08|
 |SE25-9|120x100x1.1 mm glass|790|36|2025-04-07|2025-04-12|Slump Failed, Furnace Aborted - [Temp Record](https://iowa-my.sharepoint.com/:i:/g/personal/jhpayne_uiowa_edu/EaC5INTIwm5Gp9CDD_XXN4QB2CTZNx1HxhnwIZkI3KDFuw?e=y9eYl3)|B08|
 |SPM009|150x120x1.1 mm glass|745|78|2025-04-15|2025-04-21|Slumped|VAN 304|
-|SE25-10|120x100x1.1 mm glass|730|78|2025-04-22||||
-|SE25-11|120x100x1.1 mm glass|730|120|||||
+|SE25-10|120x100x1.1 mm glass|730|78|2025-04-22|2025-04-28|Slumped|Van B11|
+|SE25-11|120x100x1.1 mm glass|730|120|2025-04-28||||

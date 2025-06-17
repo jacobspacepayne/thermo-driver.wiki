@@ -4,7 +4,7 @@ StokeSat Prototype Mirror
 
 # Sample Identification
 |ID|Material|Mandrel|Ramp (ºC/hr)|Dwell Temp (ºC)|Dwell Duration (hrs)|Start|End|Status|Location|
-|---|---|---|---|---|---|---|---|---|
+|---|---|---|---|---|---|---|---|---|---|
 |SPM001|120x100x1.1 mm glass|StokeSat Optimax OPA|96|800|24|2024-12-20|2024-12-23|Slumped|???|
 |SPM002|120x100x1.1 mm glass|StokeSat Optimax OPA|96|800|24|2024-12-23|2024-12-26|Slumped|???|
 |SPM003|120x100x1.1 mm glass|StokeSat Optimax OPA|96|800|24|2024-12-26|2024-12-29|Slumped|???|
